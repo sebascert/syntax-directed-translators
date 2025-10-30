@@ -1,0 +1,12 @@
+/build/
+
+# clang
+/.cache/clangd
+/compile_commands.json
+
+# tests
+/tests/**/output
+
+# c
+*.o
+*.out
