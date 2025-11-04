@@ -1,3 +1,4 @@
+#include "arithmetic/tr_infix_to_postfix.h"
 #include "cli.h"
 #include "lab/io.h"
 
@@ -22,6 +23,9 @@ void dispatch(const struct arguments args)
     switch (args.lab) {
         case LAB_NONE:
             eprint("no lab selected\n");
+            break;
+        case LAB_INFIX_TO_POSTFIX:
+            translate_infix_to_postfix();
             break;
     }
 }

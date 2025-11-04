@@ -2,7 +2,8 @@
 #define CLAB_CLI_H
 
 enum lab {
-    LAB_NONE = 0,
+    LAB_NONE = 0x100,  // non printable chars
+    LAB_INFIX_TO_POSTFIX,
 };
 
 const char* lab_name(enum lab lab);
