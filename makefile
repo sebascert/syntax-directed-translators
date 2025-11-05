@@ -6,6 +6,7 @@ target  := clab
 # dirs
 src_dir     := src
 include_dir := include
+lib_dir     := lib
 build_dir   := build
 
 # sources and headers
@@ -18,7 +19,7 @@ objs        := $(sources:.c=.o)
 # compiler setup
 CC          := gcc
 CSTD        := c99
-CFLAGS      := -Wall -Wextra -std=$(CSTD) -I$(include_dir)
+CFLAGS      := -Wall -Wextra -std=$(CSTD) -I$(include_dir) -I$(lib_dir)
 CFLAGS      += -g
 
 CLANGDB   := compile_commands.json
