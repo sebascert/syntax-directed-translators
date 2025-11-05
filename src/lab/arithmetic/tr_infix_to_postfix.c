@@ -1,4 +1,4 @@
-#include "arithmetic/tr_infix_to_postfix.h"
+#include "lab/arithmetic/tr_infix_to_postfix.h"
 
 #include "lab/io.h"
 

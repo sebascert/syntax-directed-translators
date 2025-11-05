@@ -1,5 +1,5 @@
-#include "arithmetic/tr_infix_to_postfix.h"
 #include "cli.h"
+#include "lab/arithmetic/tr_infix_to_postfix.h"
 #include "lab/io.h"
 
 #include <stdlib.h>
